@@ -1,0 +1,12 @@
+{
+  "scheduled": "Scheduled tasks",
+  "fallback": "Other",
+  "rules": [
+    { "name": "Video, image and audio", "any": ["video", "vídeo", "image", "imagen", "audio", "voiceover", "narration", "avatar", "animation", "reel", "thumbnail", "podcast"] },
+    { "name": "Code and builds", "any": ["rust", "cargo", "build", "unit test", "fix", "bug", "refactor", "deploy", "compile", "parser"] },
+    { "name": "Research and writing", "any": ["research", "investigación", "docs", "write", "writing", "article", "artículo", "report", "informe", "essay"] },
+    { "name": "Data and spreadsheets", "any": ["spreadsheet", "excel", "csv", "sql", "dashboard", "analysis", "análisis", "dataset", "datos"] },
+    { "name": "Agents and automation", "any": ["agent", "agente", "mcp", "hook", "skill", "workflow", "automation", "automatización"] },
+    { "name": "Tooling and setup", "any": ["monitor", "install", "instalar", "config", "setup", "doctor", "migration", "migración"] }
+  ]
+}
